@@ -67,13 +67,13 @@ export const BIBLIOTECA = [
     temas: [
       { titulo: 'Radiación',
         resumen: 'Maxwell y fasores, medios materiales, onda plana y pérdidas, Poynting, polarización, reflexión y fibra óptica.',
-        documento: null, pdf: null },
+        documento: 'Formulario: radiación', pdf: 'pdfs/riog/radiacion-formulario.pdf' },
       { titulo: 'Líneas de transmisión',
         resumen: 'Telegrafista, coeficiente de reflexión, ROE, impedancia de entrada, stubs, λ/4 y geometrías.',
-        documento: 'Formulario: líneas y guías de onda', pdf: 'pdfs/riog/lineas-y-guias-formulario.pdf' },
+        documento: 'Formulario: líneas de transmisión', pdf: 'pdfs/riog/lineas-de-transmision-formulario.pdf' },
       { titulo: 'Guías de onda y carta de Smith',
         resumen: 'Modos TE y TM en guías rectangulares y circulares, corte, dispersión y la carta de Smith.',
-        documento: null, pdf: null },
+        documento: 'Formulario: guías de onda y carta de Smith', pdf: 'pdfs/riog/guias-y-carta-de-smith-formulario.pdf' },
     ],
   },
   {
