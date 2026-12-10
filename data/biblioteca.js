@@ -70,7 +70,7 @@ export const BIBLIOTECA = [
         documento: null, pdf: null },
       { titulo: 'Líneas de transmisión',
         resumen: 'Telegrafista, coeficiente de reflexión, ROE, impedancia de entrada, stubs, λ/4 y geometrías.',
-        documento: null, pdf: null },
+        documento: 'Formulario: líneas y guías de onda', pdf: 'pdfs/riog/lineas-y-guias-formulario.pdf' },
       { titulo: 'Guías de onda y carta de Smith',
         resumen: 'Modos TE y TM en guías rectangulares y circulares, corte, dispersión y la carta de Smith.',
         documento: null, pdf: null },
